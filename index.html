@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The late alarm clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <audio id="alarm" src="music/alarm.mp3" loop preload="auto"></audio>
+  <audio id="clothes" src="music/clothes.mp3" preload="auto"></audio>
+  <audio id="run" src="music/run.mp3" preload="auto"></audio>
+
+  <!-- Scene 0 -->
+  <div class="scene photo" id="scene0">
+    <div class="copy">
+      <p class="introLine">Class starts at 9 AM tomorrow.</p>
+      <p class="introLine">An 8 AM alarm will definitely be enough.</p>
+      <button class="pillBtn">Sleep</button>
+    </div>
+  </div>
+
+  <!-- Scene 1 -->
+  <div class="scene" id="scene1">
+    <div class="clock">07:59</div>
+    <p class="copy scene1Copy">I can sleep for a little while longer…</p>
+  </div>
+
+  <!-- Scene 2 -->
+  <div class="scene shake" id="scene2">
+    <div class="clock2">08:00</div>
+    <p class="copy scene2Copy">Wait — it's already 8 AM?<br>Whatever, there's still time.<br>Let me snooze it a bit.</p>
+    <button class="fleeBtn" id="fleeBtn">Get up</button>
+    <button class="pillBtn" id="snoozeBtn">Snooze</button>
+  </div>
+
+  <!-- Scene 3 -->
+  <div class="scene photo" id="scene3">
+    <p class="copy sleepLine">So sleepy…<br>Another five minutes won't hurt, right?</p>
+    <div class="bar"><div id="barFill"></div></div>
+    <p class="small">Hold the screen to turn off the alarm</p>
+  </div>
+
+  <!-- Scene 4 -->
+  <div class="scene photo panic" id="scene4">
+    <p class="copy scene4Copy">Oh no… it's already 9 AM? I'm late!<br>I need to go to school. Hope it's not too late.🙏</p>
+    <button class="pillBtn" id="wakeBtn">Get up</button>
+  </div>
+
+  <!-- Scene 5 -->
+  <div class="scene" id="scene5">
+    <img class="alarmList" src="images/alarms.jpg" alt="My alarm list">
+    <p class="copy scene5Copy">This is based on my real experience.<br>Since then, I set a bunch of alarms for my 9 AM classes 😭<br>Hope none of us is ever late again!</p>
+    <button class="pillBtn" id="againBtn">Start over</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
